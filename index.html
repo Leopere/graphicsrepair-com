@@ -6,12 +6,23 @@
   <title>Graphics Repair Canada</title>
   <meta name="description" content="graphicsrepair.com is the .com alias for Graphics Repair Canada.">
   <link rel="canonical" href="https://graphicsrepair.ca/">
-  <meta http-equiv="refresh" content="0; url=https://graphicsrepair.ca/">
+  <noscript><meta http-equiv="refresh" content="1; url=https://graphicsrepair.ca/"></noscript>
   <link rel="stylesheet" href="/assets/style.css">
   <script src="/assets/ga4.js"></script>
-  <script>location.replace('https://graphicsrepair.ca/');</script>
+  <script>
+    // Allow queued page views to dispatch without waiting indefinitely for trackers.
+    function redirect() {
+      location.replace('https://graphicsrepair.ca/');
+    }
+    const deadline = setTimeout(redirect, 1500);
+    window.addEventListener('load', () => {
+      clearTimeout(deadline);
+      setTimeout(redirect, 150);
+    });
+  </script>
 </head>
 <body>
+  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1764271592154730&amp;ev=PageView&amp;noscript=1" /></noscript>
   <main>
     <h1>Graphics Repair Canada</h1>
     <p>graphicsrepair.com is the .com alias for Graphics Repair Canada.</p>
